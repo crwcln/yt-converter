@@ -1,0 +1,36 @@
+# API key (saved locally, never commit this)
+~/.yt_converter_key
+.yt_converter_key
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output files (optional — remove if you want to commit exports)
+*.csv
+*.tsv
